@@ -1,0 +1,33 @@
+mode = "dark"
+
+# Calm steel blue, never navy
+accent = "#93B9E4"
+selection = "#3A4A60"
+muted = "#B0A295"
+
+background = "#1D1815"
+dark_background = "#171310"
+darker_background = "#110E0C"
+lighter_background = "#2A231E"
+
+foreground = "#F5F5F5"
+dark_foreground = "#BDBAB6"
+light_foreground = "#E4E4E4"
+bright_foreground = "#FFFFFF"
+
+# Soft desert red
+red = "#E0857B"
+yellow = "#D9B277"
+orange = "#D09465"
+green = "#A3AC7D"
+cyan = "#8FB5B8"
+blue = "#93B9E4"
+magenta = "#B294B5"
+brown = "#94755A"
+
+bright_red = "#EDA096"
+bright_yellow = "#E8C894"
+bright_green = "#B9C294"
+bright_cyan = "#A9CCCE"
+bright_blue = "#B0CEEE"
+bright_magenta = "#C8ADCA"
